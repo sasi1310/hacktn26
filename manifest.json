@@ -7,19 +7,19 @@
   "scope": "/hacktn26/",
   "short_name": "hacktn",
   "start_url": "/hacktn26/",
-  "theme_color": "#ffffff",
+  "theme_color": "#050816",
   "id": "/hacktn26/",
   "description": "Discover college hackathons, deadlines, tracks, and registration links across Tamil Nadu.",
   "icons": [
     {
-      "src": "192.jpg",
+      "src": "192.png",
       "sizes": "192x192",
-      "type": "image/jpeg"
+      "type": "image/png"
     },
     {
-      "src": "512.jpg",
+      "src": "512.png",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/png"
     }
   ]
 }
