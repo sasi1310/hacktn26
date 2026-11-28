@@ -1,0 +1,13 @@
+{
+  "background_color": "#050816",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "hackTN",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "hacktn",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "/hacktn26/",
+  "description": "discover colledge hackathons, deadlines, tracks, and registration links across tamilnadu"
+}
